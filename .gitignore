@@ -1,0 +1,24 @@
+# Maven build output
+target/
+*.jar
+
+# IDE files
+.idea/
+*.iml
+.eclipse/
+.classpath
+.project
+.settings/
+
+# Logs
+logs/
+*.log
+
+# Environment / secrets — NEVER commit these
+.env
+*.env
+traceiq-local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
